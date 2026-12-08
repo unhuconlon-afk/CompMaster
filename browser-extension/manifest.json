@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Local-First Computer Use Bridge",
+  "version": "0.2.0",
+  "description": "Local-First Computer Use Bridge for Chrome Extension automation",
+  "permissions": [
+    "debugger",
+    "tabGroups",
+    "tabs",
+    "activeTab",
+    "nativeMessaging",
+    "alarms",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

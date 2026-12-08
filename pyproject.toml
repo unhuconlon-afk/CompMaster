@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-computer-use-mcp"
+version = "2.1.0"
+description = "Zero-setup Local-First Universal MCP Server for Windows UI Automation, Chrome MV3 Bridge, Local Vision/OCR, Deterministic 0-Token Skill Compiler, PiP Isolation, and CuWatchdog Guardrails."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+license = {text = "MIT"}
+
+[project.urls]
+Homepage = "https://github.com/unhuconlon-afk/CompMaster"
+Repository = "https://github.com/unhuconlon-afk/CompMaster"
+
+[project.scripts]
+cu-mcp = "cu_mcp.cli:main"
+cu = "cli.cu:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["cu_mcp*", "cli*", "daemon*", "hooks*"]
+exclude = ["tests*", "dist*", "benchmarks*", "docs*"]

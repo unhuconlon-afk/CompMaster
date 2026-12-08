@@ -1,0 +1,14 @@
+{
+  "name": "local-computer-use",
+  "displayName": "Local-First Hybrid Computer Use",
+  "version": "2.1.0",
+  "homepage": "https://github.com/unhuconlon-afk/CompMaster",
+  "repository": "https://github.com/unhuconlon-afk/CompMaster",
+  "description": "Zero-setup Local-first Windows UI Automation, Physical Mouse/Keyboard Engine, Chrome MV3 Bridge, Local Vision/OCR, Deterministic Skill Compiler (<100ms, 0 tokens), PiP Isolation, and WORM Audit Guardrails.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Inspect open desktop windows and run safe UI actions with cu state",
+    "Compile repeated workflows into a signed zero-token skill with cu skill mine",
+    "Run an isolated GUI task inside PiP mode and verify the WORM audit chain"
+  ]
+}

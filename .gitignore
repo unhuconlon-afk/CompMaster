@@ -1,0 +1,44 @@
+# Runtime state, secrets, telemetry & WORM audit databases
+.cu_state/
+.env
+.env.*
+session.key
+audit_worm.sqlite*
+worm_anchor.sha256
+daemon_audit.jsonl
+pip_session.json
+policy_profile.json
+watchdog.pid
+daemon.pid
+daemon.heartbeat
+token_metrics.jsonl
+token_dashboard.html
+control_center.json
+mcp_http.token
+KILL_SWITCH
+PAUSED_FOR_HUMAN
+
+# Build outputs & distribution archives
+dist/
+build/
+*.egg-info/
+**/bin/
+**/obj/
+*.zip
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Temp, logs & IDE files
+*.tmp
+*.log
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini

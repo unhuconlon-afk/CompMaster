@@ -1,0 +1,320 @@
+{
+  "benchmark": {
+    "timestampUtc": "2026-12-06T09:42:36.2990638Z",
+    "engine": "CuEngine (.NET 9 UIA2 + COM UIA3)",
+    "dpiAwarenessV2": true,
+    "systemDpi": 96,
+    "windowDpi": 96,
+    "targetNodeCount": 15,
+    "rawNodesSeen": 15,
+    "filteredNodesKept": 9,
+    "noiseReductionPct": 40,
+    "estimatedRawTokens": 570,
+    "estimatedFilteredTokens": 154,
+    "coldFirstScanMs": 102.68,
+    "uia2Uncached": {
+      "meanMs": 180.03,
+      "p50Ms": 180.03,
+      "p95Ms": 220.28,
+      "minMs": 135.31,
+      "maxMs": 224.75
+    },
+    "uia2Cached": {
+      "meanMs": 59.86,
+      "p50Ms": 59.86,
+      "p95Ms": 62.45,
+      "minMs": 56.97,
+      "maxMs": 62.74
+    },
+    "uia3Mta": {
+      "meanMs": 36.42,
+      "p50Ms": 36.42,
+      "p95Ms": 41.67,
+      "minMs": 30.6,
+      "maxMs": 42.25
+    },
+    "uia3Sta": {
+      "meanMs": 98.88,
+      "p50Ms": 98.88,
+      "p95Ms": 101.37,
+      "minMs": 96.1,
+      "maxMs": 101.65
+    },
+    "warmP50Ms": 59.86,
+    "warmP95Ms": 62.45,
+    "speedupUia2VsUncached": 3.01,
+    "speedupUia3MtaVsUncached": 4.94,
+    "uia3Note": null
+  },
+  "task_summary": {
+    "total_tasks": 20,
+    "categories": {
+      "electron": 5,
+      "win32_office": 5,
+      "authenticated_web": 5,
+      "canvas_unlabeled": 5
+    },
+    "tasks": [
+      {
+        "id": "T01",
+        "category": "win32_office",
+        "app": "winword.exe",
+        "target_tier": "native",
+        "risk_level": "low",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Open Word document and verify main canvas element exists"
+      },
+      {
+        "id": "T02",
+        "category": "win32_office",
+        "app": "excel.exe",
+        "target_tier": "native",
+        "risk_level": "low",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Open Excel spreadsheet and verify sheet text contains active cell"
+      },
+      {
+        "id": "T03",
+        "category": "win32_office",
+        "app": "powerpnt.exe",
+        "target_tier": "native",
+        "risk_level": "medium",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "tree_hash_changed",
+        "goal": "Load PowerPoint presentation and verify slide view tree hash changed"
+      },
+      {
+        "id": "T04",
+        "category": "win32_office",
+        "app": "outlook.exe",
+        "target_tier": "native",
+        "risk_level": "medium",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Launch Outlook inbox and confirm mail list pane element exists"
+      },
+      {
+        "id": "T05",
+        "category": "win32_office",
+        "app": "onenote.exe",
+        "target_tier": "native",
+        "risk_level": "low",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Open OneNote notebook and verify notebook title text contains section"
+      },
+      {
+        "id": "T06",
+        "category": "electron",
+        "app": "code.exe",
+        "target_tier": "web_container",
+        "risk_level": "low",
+        "cold_warm_required": true,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Open VS Code workspace and verify explorer sidebar element exists"
+      },
+      {
+        "id": "T07",
+        "category": "electron",
+        "app": "slack.exe",
+        "target_tier": "web_container",
+        "risk_level": "medium",
+        "cold_warm_required": true,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Launch Slack workspace and verify channel header text contains name"
+      },
+      {
+        "id": "T08",
+        "category": "electron",
+        "app": "teams.exe",
+        "target_tier": "web_container",
+        "risk_level": "medium",
+        "cold_warm_required": true,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "tree_hash_changed",
+        "goal": "Open Microsoft Teams meeting view and verify DOM tree hash changed"
+      },
+      {
+        "id": "T09",
+        "category": "electron",
+        "app": "discord.exe",
+        "target_tier": "web_container",
+        "risk_level": "low",
+        "cold_warm_required": true,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Open Discord server and verify voice channel element exists"
+      },
+      {
+        "id": "T10",
+        "category": "electron",
+        "app": "obsidian.exe",
+        "target_tier": "web_container",
+        "risk_level": "low",
+        "cold_warm_required": true,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Launch Obsidian vault and verify graph view text contains nodes"
+      },
+      {
+        "id": "T11",
+        "category": "authenticated_web",
+        "app": "chrome.exe",
+        "target_tier": "browser_auth",
+        "risk_level": "high",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Navigate to mail webapp and verify user avatar element exists"
+      },
+      {
+        "id": "T12",
+        "category": "authenticated_web",
+        "app": "chrome.exe",
+        "target_tier": "browser_auth",
+        "risk_level": "high",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Open project dashboard webapp and verify header text contains project name"
+      },
+      {
+        "id": "T13",
+        "category": "authenticated_web",
+        "app": "msedge.exe",
+        "target_tier": "browser_auth",
+        "risk_level": "high",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "tree_hash_changed",
+        "goal": "Log into enterprise portal and verify auth session tree hash changed"
+      },
+      {
+        "id": "T14",
+        "category": "authenticated_web",
+        "app": "chrome.exe",
+        "target_tier": "browser_auth",
+        "risk_level": "medium",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Open cloud console webapp and verify resource tree element exists"
+      },
+      {
+        "id": "T15",
+        "category": "authenticated_web",
+        "app": "msedge.exe",
+        "target_tier": "browser_auth",
+        "risk_level": "medium",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Access document repository webapp and verify search input text contains prompt"
+      },
+      {
+        "id": "T16",
+        "category": "canvas_unlabeled",
+        "app": "custom_canvas.exe",
+        "target_tier": "gpu_raster",
+        "risk_level": "high",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "tree_hash_changed",
+        "goal": "Render custom CAD canvas and verify WebGL framebuffer tree hash changed"
+      },
+      {
+        "id": "T17",
+        "category": "canvas_unlabeled",
+        "app": "vector_editor.exe",
+        "target_tier": "gpu_raster",
+        "risk_level": "high",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Load vector design workspace and verify SVG artboard element exists"
+      },
+      {
+        "id": "T18",
+        "category": "canvas_unlabeled",
+        "app": "map_viewer.exe",
+        "target_tier": "gpu_raster",
+        "risk_level": "medium",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "text_contains",
+        "goal": "Open 3D map viewport and verify tile coordinator text contains coordinates"
+      },
+      {
+        "id": "T19",
+        "category": "canvas_unlabeled",
+        "app": "game_engine.exe",
+        "target_tier": "gpu_raster",
+        "risk_level": "high",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "tree_hash_changed",
+        "goal": "Initialize viewport editor and verify scene graph tree hash changed"
+      },
+      {
+        "id": "T20",
+        "category": "canvas_unlabeled",
+        "app": "video_timeline.exe",
+        "target_tier": "gpu_raster",
+        "risk_level": "medium",
+        "cold_warm_required": false,
+        "arg_slots": [
+          "$arg_0"
+        ],
+        "postcondition": "element_exists",
+        "goal": "Open timeline workspace and verify playhead control element exists"
+      }
+    ]
+  }
+}

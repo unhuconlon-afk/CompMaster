@@ -1,0 +1,181 @@
+tasks:
+  - id: T01
+    category: win32_office
+    app: winword.exe
+    target_tier: native
+    risk_level: low
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Open Word document and verify main canvas element exists"
+  - id: T02
+    category: win32_office
+    app: excel.exe
+    target_tier: native
+    risk_level: low
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Open Excel spreadsheet and verify sheet text contains active cell"
+  - id: T03
+    category: win32_office
+    app: powerpnt.exe
+    target_tier: native
+    risk_level: medium
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: tree_hash_changed
+    goal: "Load PowerPoint presentation and verify slide view tree hash changed"
+  - id: T04
+    category: win32_office
+    app: outlook.exe
+    target_tier: native
+    risk_level: medium
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Launch Outlook inbox and confirm mail list pane element exists"
+  - id: T05
+    category: win32_office
+    app: onenote.exe
+    target_tier: native
+    risk_level: low
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Open OneNote notebook and verify notebook title text contains section"
+  - id: T06
+    category: electron
+    app: code.exe
+    target_tier: web_container
+    risk_level: low
+    cold_warm_required: true
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Open VS Code workspace and verify explorer sidebar element exists"
+  - id: T07
+    category: electron
+    app: slack.exe
+    target_tier: web_container
+    risk_level: medium
+    cold_warm_required: true
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Launch Slack workspace and verify channel header text contains name"
+  - id: T08
+    category: electron
+    app: teams.exe
+    target_tier: web_container
+    risk_level: medium
+    cold_warm_required: true
+    arg_slots: ["$arg_0"]
+    postcondition: tree_hash_changed
+    goal: "Open Microsoft Teams meeting view and verify DOM tree hash changed"
+  - id: T09
+    category: electron
+    app: discord.exe
+    target_tier: web_container
+    risk_level: low
+    cold_warm_required: true
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Open Discord server and verify voice channel element exists"
+  - id: T10
+    category: electron
+    app: obsidian.exe
+    target_tier: web_container
+    risk_level: low
+    cold_warm_required: true
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Launch Obsidian vault and verify graph view text contains nodes"
+  - id: T11
+    category: authenticated_web
+    app: chrome.exe
+    target_tier: browser_auth
+    risk_level: high
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Navigate to mail webapp and verify user avatar element exists"
+  - id: T12
+    category: authenticated_web
+    app: chrome.exe
+    target_tier: browser_auth
+    risk_level: high
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Open project dashboard webapp and verify header text contains project name"
+  - id: T13
+    category: authenticated_web
+    app: msedge.exe
+    target_tier: browser_auth
+    risk_level: high
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: tree_hash_changed
+    goal: "Log into enterprise portal and verify auth session tree hash changed"
+  - id: T14
+    category: authenticated_web
+    app: chrome.exe
+    target_tier: browser_auth
+    risk_level: medium
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Open cloud console webapp and verify resource tree element exists"
+  - id: T15
+    category: authenticated_web
+    app: msedge.exe
+    target_tier: browser_auth
+    risk_level: medium
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Access document repository webapp and verify search input text contains prompt"
+  - id: T16
+    category: canvas_unlabeled
+    app: custom_canvas.exe
+    target_tier: gpu_raster
+    risk_level: high
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: tree_hash_changed
+    goal: "Render custom CAD canvas and verify WebGL framebuffer tree hash changed"
+  - id: T17
+    category: canvas_unlabeled
+    app: vector_editor.exe
+    target_tier: gpu_raster
+    risk_level: high
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Load vector design workspace and verify SVG artboard element exists"
+  - id: T18
+    category: canvas_unlabeled
+    app: map_viewer.exe
+    target_tier: gpu_raster
+    risk_level: medium
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: text_contains
+    goal: "Open 3D map viewport and verify tile coordinator text contains coordinates"
+  - id: T19
+    category: canvas_unlabeled
+    app: game_engine.exe
+    target_tier: gpu_raster
+    risk_level: high
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: tree_hash_changed
+    goal: "Initialize viewport editor and verify scene graph tree hash changed"
+  - id: T20
+    category: canvas_unlabeled
+    app: video_timeline.exe
+    target_tier: gpu_raster
+    risk_level: medium
+    cold_warm_required: false
+    arg_slots: ["$arg_0"]
+    postcondition: element_exists
+    goal: "Open timeline workspace and verify playhead control element exists"

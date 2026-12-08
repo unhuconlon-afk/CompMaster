@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "desktop": {
+      "command": "python",
+      "args": ["mcp/server.py"],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}
